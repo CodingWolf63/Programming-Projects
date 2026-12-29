@@ -10,7 +10,7 @@ using namespace std;
 
 int main()
 {
-	// Display the message "Hello World" in the console.
+	// Display the message "Hello World!" in the console.
 	// "endl" moves the cursor to the next line.
 	cout << "Hello World!" << endl;
 	
